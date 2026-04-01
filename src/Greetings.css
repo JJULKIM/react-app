@@ -1,0 +1,21 @@
+.greeting {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.sara {
+    color: blue;
+    background-color: #eef4ff;
+}
+
+.cahal {
+    color: green;
+    background-color: #eefbea;
+}
+
+.edite {
+    color: purple;
+    background-color: #f6edff;
+}
